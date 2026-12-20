@@ -1,0 +1,3 @@
+# Optional visual similarity dependencies (install only when ENABLE_CLIP=true)
+pillow==11.0.0
+sentence-transformers==3.3.1

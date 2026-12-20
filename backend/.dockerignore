@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+storage/uploads/temp_sessions/
+storage/fixgen.db-wal
+storage/fixgen.db-shm
+*.zip
+.git/
+.DS_Store
+Thumbs.db

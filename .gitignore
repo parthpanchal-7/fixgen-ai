@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Heavy raw dataset & runtime uploads
+dataset/
+backend/storage/uploads/manuals/*
+backend/storage/uploads/bills/*
+backend/storage/uploads/temp_sessions/*
+backend/storage/chroma_db/*
+backend/storage/fixgen.db
+backend/storage/fixgen.db-journal
+backend/storage/fixgen.db-wal
+backend/storage/fixgen.db-shm
+!**/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
